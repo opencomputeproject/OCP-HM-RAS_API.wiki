@@ -1,4 +1,4 @@
-![OCP-Open-compute-hardware-fault-management-icon-3x-v1-1a](https://github.com/opencomputeproject/OCP-HM-RAS_API/assets/111308254/d3b1e250-f09d-4ce3-a3b4-d95ac4958888)
+<img src="https://github.com/opencomputeproject/OCP-HM-RAS_API/assets/111308254/d3b1e250-f09d-4ce3-a3b4-d95ac4958888" width="125" alt="RAS API Workstream logo" />
 
 # Welcome to the OCP **RAS API** workstream WIKI!
 
