@@ -54,6 +54,6 @@ Participate in the discussion, mailing list: OCP-RAS-API@OCP-All.groups.io [Mail
 
 ### Presentations &amp; Other Documents
 
-OCP Presentation Template - please contact [Michael Schill](mailto:michael@opencompute.org) or [Archna Haylock](mailto:archna@opencompute.org) for a copy
+OCP Presentation Template - please contact [Michael Schill](mailto:michael@opencompute.org) for a copy
 
 ## Past Meeting Recordings
