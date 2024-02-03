@@ -1,0 +1,72 @@
+<img src="https://github.com/opencomputeproject/OCP-HM-RAS_API/assets/111308254/d3b1e250-f09d-4ce3-a3b4-d95ac4958888" width="125" alt="RAS API Workstream logo" />
+
+==Welcome==
+
+:Welcome to the OCP '''RAS API''' workstream. This is a CLA workstream of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
+
+:This workstream is under CLA so in order to participate we need to sign a [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true RAS API CLA  ].
+
+:'''Disclaimer''': Please do not submit any confidential information to the Project Community. <br />All presentation materials, proposals, meeting minutes and/or supporting documents can be utilize for the upcoming RAS API specification. <br /> If you have any questions please contact OCP.
+
+==Workstream Overview==
+
+This workstream will be working on creating the RAS API specification.  
+
+===Problem Statement===
+
+Having no industry standard for RAS management makes each HW vendor solution specific and resource intensive; while delaying RAS feature adoption. <br />
+
+When creating a specification to solve the standardization problem some major pain points need to be considered:
+
+* Specification for  common '''abstraction''' for RAS  between software and hardware that is '''vendor agnostic''' as well as '''platform agnostic'''.
+* Connectivity for RAS management should allow '''co-existence''' of In Band and Out of Band methods
+* '''Logging''' mechanism must solve RAS unique problems (Error storms, error sampling, etc.) 
+* RAS feature '''abstraction''' should be generic enough to have open source drivers that can do a reasonable job at managing RAS;<br /> while leaving the opportunity for hardware vendor to differentiate and keep innovating. 
+
+===Methodology===
+
+The current baseline is [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true Revision 0.8].  We plan to meet with companies that agree with this objective in order to draft a complete specification that solves the problem statement. 
+
+==Workstream Leadership==
+
+* [mailto:acwalton@google.com Drew Walton] (Google)
+* [mailto:antonio.j.hasbun.marin@intel.com Antonio Hasbun] (Intel)
+
+==Get Involved==
+
+The process to join the workstream is as follows:
+
+* Join the mailing list: [mailto:OCP-RAS-API+subscribe@OCP-All.groups.io OCP-RAS-API+subscribe@OCP-All.groups.io]
+* Join the [https://drive.google.com/drive/folders/0AKz7Api2DyIRUk9PVA Google drive] This will grant you access to the Google drive for the workstream and we can download and get the CLA signed
+
+This is a link to the CLA that needs to be signed in order to participate in the workstream. [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true RAS API CLA  ]
+
+===Workstream Meetings require a signed CLA, please add yourself to the communication channels to get the invitation after signing the CLA. ===
+
+===Mailing List ===
+
+Participate in the discussion, mailing list:  OCP-RAS-API@OCP-All.groups.io [https://ocp-all.groups.io/g/OCP-RAS-API Mailing List Info]
+
+==Links to Documents==
+
+* [https://drive.google.com/drive/folders/0AKz7Api2DyIRUk9PVA Work in Progress Documents Folder]:===
+
+===Presentations & Other Documents===
+
+OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
+
+==Past Meeting Recordings==
+
+* [https://www.youtube.com/watch?v=L5dc4_LNbSo January 30, 2024]
+* [https://www.youtube.com/watch?v=16AWcXf2AJM January 16, 2024]
+* [https://www.youtube.com/watch?v=khnzPrdT988 December 19, 2023]
+* [https://www.youtube.com/watch?v=hv1GImUmA-g December 12, 2023]
+* [https://www.youtube.com/watch?v=NBvBHovR-Qg December 05, 2023]
+* [https://www.youtube.com/watch?v=PcQVw3pq09M November 28, 2023]
+* [https://www.youtube.com/watch?v=uplsaLtRlAQ November 14, 2023]
+* [https://www.youtube.com/watch?v=Y9FTmDnJ4TM October 31, 2023]
+* [https://www.youtube.com/watch?v=lYJ4P8St4W8 October 03, 2023]
+* [https://www.youtube.com/watch?v=mlZn_WIMRkE September 05, 2023]
+* [https://www.youtube.com/watch?v=XfAlKfK4nCA August 22, 2023]
+* [https://www.youtube.com/watch?v=JAtnh-i9dyk August 21, 2023]
+* [https://www.youtube.com/watch?v=wfbO8C7nhi4 August 08, 2023]
