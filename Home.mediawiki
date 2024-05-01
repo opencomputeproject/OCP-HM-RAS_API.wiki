@@ -55,18 +55,3 @@ Participate in the discussion, mailing list:  OCP-RAS-API@OCP-All.groups.io [htt
 
 OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
-==Past Meeting Recordings==
-
-* [https://www.youtube.com/watch?v=L5dc4_LNbSo January 30, 2024]
-* [https://www.youtube.com/watch?v=16AWcXf2AJM January 16, 2024]
-* [https://www.youtube.com/watch?v=khnzPrdT988 December 19, 2023]
-* [https://www.youtube.com/watch?v=hv1GImUmA-g December 12, 2023]
-* [https://www.youtube.com/watch?v=NBvBHovR-Qg December 05, 2023]
-* [https://www.youtube.com/watch?v=PcQVw3pq09M November 28, 2023]
-* [https://www.youtube.com/watch?v=uplsaLtRlAQ November 14, 2023]
-* [https://www.youtube.com/watch?v=Y9FTmDnJ4TM October 31, 2023]
-* [https://www.youtube.com/watch?v=lYJ4P8St4W8 October 03, 2023]
-* [https://www.youtube.com/watch?v=mlZn_WIMRkE September 05, 2023]
-* [https://www.youtube.com/watch?v=XfAlKfK4nCA August 22, 2023]
-* [https://www.youtube.com/watch?v=JAtnh-i9dyk August 21, 2023]
-* [https://www.youtube.com/watch?v=wfbO8C7nhi4 August 08, 2023]
