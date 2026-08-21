@@ -1,57 +1,103 @@
-<img src="https://github.com/opencomputeproject/OCP-HM-RAS_API/assets/111308254/d3b1e250-f09d-4ce3-a3b4-d95ac4958888" width="125" alt="RAS API Workstream logo" />
+[[File:Opencompute-TM-logo-2-600w-v1-1.png|right]]
+== What is the Open Compute Project? ==
 
-==Welcome==
+The Open Compute Project is a rapidly growing community of engineers around the world whose mission is to design and enable the delivery of the most efficient server, storage and data center hardware designs available for scalable computing. Currently there are eleven Project Groups that individuals and organizations can get involved with and participate in.
 
-:Welcome to the OCP '''RAS API''' workstream. This is a CLA workstream of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
+= Participate =
 
-:This workstream is under CLA so in order to participate we need to sign a [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true RAS API CLA  ].
+If you are interested in working with the Open Compute Project, we are glad to welcome you to our community. There are several ways to get involved with OCP.  We encourage everyone to take a look at the [[http://www.opencompute.org/ OCP website]] and to sign up for our [https://ocp-all.groups.io/g/main mailing lists] to participate in the project meetings.  
 
-:'''Disclaimer''': Please do not submit any confidential information to the Project Community. <br />All presentation materials, proposals, meeting minutes and/or supporting documents can be utilize for the upcoming RAS API specification. <br /> If you have any questions please contact OCP.
+==How to Join==
+*[https://www.opencompute.org/membership/how-to-join Become a Member]
 
-==Workstream Overview==
+Corporate Tiered Membership
+*[https://www.opencompute.org/membership/agreements Membership Agreements]
+*[https://www.opencompute.org/membership/membership-organizational-directory Membership Directory]
 
-This workstream will be working on creating the RAS API specification.  
+==How to Contribute==
+*[https://www.opencompute.org/contributions/how-to-contribute OCP Contribution Process]
+*[https://www.opencompute.org/contributions/agreements Contribution Agreements]
 
-===Problem Statement===
+= Foundation Structure =
+The Open Compute Project Foundation is a Delaware corporation under IRC 501(c)(6). 
 
-Having no industry standard for RAS management makes each HW vendor solution specific and resource intensive; while delaying RAS feature adoption. <br />
+==OCP Staff==
+*George Tchaparian - CEO
+*Bill Carter - OCP Fellow Emeritus
+*Cliff Grossner - VP Market Intelligence [mailto:cliff@opencompute.org cliff@opencompute.org]
+*Dirk Van Slyke - Chief Marketing Officer [mailto:dirkv@opencompute.org dirkv@opencompute.org]
+*Nick Bullock - Chief Finance Officer [mailto:nick@opencompute.org nick@opencompute.org]
+*Zane Ball - Chief Technology Officer [mailto:zane@opencompute.org zane@opencompute.org]
+*Steve Helvie - VP of Emerging Markets [mailto:steve@opencompute.org steve@opencompute.org]
+*James Kelly - VP Market Intelligence and Innovation [mailto:james@opencompute.org james@opencompute.org]
+*Russ Wunderlich - Principal Hardware Engineer [mailto:russ@opencompute.org russ@opencompute.org]
+*Kali Burdette - Senior Director of Global Events [mailto:kali@opencompute.org kali@opencompute.org]
+*Michael Schill - Senior Director of Community [mailto:michael@opencompute.org michael@opencompute.org]
+*Rob Coyle - Senior Director of Member Experience [mailto:rob@opencompute.org rob@opencompute.org]
+*Kevin Kifer - Director of IT &amp; Digital Services [mailto:kevin@opencompute.org kevin@opencompute.org]
+*Kate Hendle - Meeting Planner [mailto:kate@opencompute.org kate@opencompute.org]
+*Mark Dansie - Head of Data Center Facility Programs [mailto:mark@opencompute.org mark@opencompute.org]
+*Raúl Álvarez - European Market Development Manager [mailto:raul@opencompute.org raul@opencompute.org]
+*Laura Holst - Operations Coordinator [mailto:laura@opencompute.org laura@opencompute.org]
+*Jonae Powers - Event Coordinator [mailto:jonae@opencompute.org jonae@opencompute.org]
+*Alicia Schap - Community Operations Specialist [mailto:alicia@opencompute.org alicia@opencompute.org]
+*Ewa McCurdy - Solution Provider Program Manager [mailto:ewa@opencompute.org ewa@opencompute.org]
+*Eric Fritsch - Controller [mailto:eric@opencompute.org eric@opencompute.org]
+*Vy Nguyen - SP Program Coordinator [mailto:vy@opencompute.org vy@opencompute.org]
+*Andrew Jones - Member Experience Specialist [mailto:andrew@opencompute.org andrew@opencompute.org]
 
-When creating a specification to solve the standardization problem some major pain points need to be considered:
+==Board of Directors==
+The OCP Foundation is governed by its Board of Directors:
 
-* Specification for  common '''abstraction''' for RAS  between software and hardware that is '''vendor agnostic''' as well as '''platform agnostic'''.
-* Connectivity for RAS management should allow '''co-existence''' of In Band and Out of Band methods
-* '''Logging''' mechanism must solve RAS unique problems (Error storms, error sampling, etc.) 
-* RAS feature '''abstraction''' should be generic enough to have open source drivers that can do a reasonable job at managing RAS;<br /> while leaving the opportunity for hardware vendor to differentiate and keep innovating. 
+===Chair===
+*David Ramku, Meta
 
-===Methodology===
+The Board of Directors charters the Projects and sets the strategic mission and focus of the OCP Foundation.
 
-The current baseline is [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true Revision 0.8].  We plan to meet with companies that agree with this objective in order to draft a complete specification that solves the problem statement. 
+==Steering Committee==
+The Steering Committee (SC) reviews and approves all new specs which are submitted to the OCP Foundation.
 
-==Workstream Leadership==
+The SC seats that mirror the OCP Projects are elected seats.  For more information on the community election process go to: http://www.opencompute.org/wiki/Governance
 
-* [mailto:acwalton@google.com Drew Walton] (Google)
-* [mailto:antonio.j.hasbun.marin@intel.com Antonio Hasbun] (Intel)
+== OCP Project Groups ==
+Specifications and designs are contributed to the OCP Foundation through the OCP Projects.
+Each Project Group has Project Leads. The Project Leads run the monthly project calls and assist with specification & design submissions.
+To join the conversation and attend a project meeting, visit the OCP Projects page [http://opencompute.org/projects/ here].
+* [[Cooling Environments]]
+* [[Data Center Facility]]
+* [[Hardware Management]]
+* [[Networking]]
+* [[Open System Firmware]]
+* [[Rack & Power]]
+* [[Security]]
+* [[Server]]
+* [[Storage]]
+* [[Telcos]]
+* [[Time Appliance Project]]
+* [https://www.opencompute.org/w/index.php?title=OCP_Sustainability_Project Sustainability Project]
 
-==Get Involved==
+Strategic Initiatives
+* [https://www.opencompute.org/w/index.php?title=OCP_Open-Systems-for-AI Open Systems for AI]
+* [https://www.opencompute.org/w/index.php?title=OCP_Open-Cluster-Designs-for-AI Open Cluster Designs for AI]
 
-The process to join the workstream is as follows:
+== Future Technologies Initiative ==
+* [[OCP Future Technologies Initiative]]
 
-* Join the mailing list: [mailto:OCP-RAS-API+subscribe@OCP-All.groups.io OCP-RAS-API+subscribe@OCP-All.groups.io]
-* Join the [https://drive.google.com/drive/folders/0AKz7Api2DyIRUk9PVA Google drive] This will grant you access to the Google drive for the workstream and we can download and get the CLA signed
+== Regional Communities ==
 
-This is a link to the CLA that needs to be signed in order to participate in the workstream. [https://docs.google.com/document/d/1LhGtwIdhw7XuH84rPfRRq8grhl-fsIN1/edit?usp=share_link&ouid=115560947677973489092&rtpof=true&sd=true RAS API CLA  ]
+* [https://www.opencompute.org/wiki/OCP_Regional_Community:_China OCP China]
+* [https://www.opencompute.org/wiki/OCP_Regional_Community:_Europe OCP Europe]
+* [https://www.opencompute.org/wiki/OCP_Regional_Community:_Japan OCP Japan]
+* [https://www.opencompute.org/wiki/OCP_Regional_Community:_Korea OCP Korea]
+* [https://www.opencompute.org/wiki/OCP_Regional_Community:_Taiwan OCP Taiwan]
 
-===Workstream Meetings require a signed CLA, please add yourself to the communication channels to get the invitation after signing the CLA. ===
+=Contributions=
+* [https://www.opencompute.org/contributions OCP Contributions]
+* [https://www.opencompute.org/contributions/how-to-contribute Contribution Process]
 
-===Mailing List ===
+=Governance=
+* [https://www.opencompute.org/about/ocp-policies Governance]
 
-Participate in the discussion, mailing list:  OCP-RAS-API@OCP-All.groups.io [https://ocp-all.groups.io/g/OCP-RAS-API Mailing List Info]
-
-==Links to Documents==
-
-* [https://drive.google.com/drive/folders/0AKz7Api2DyIRUk9PVA Work in Progress Documents Folder]:===
-
-===Presentations & Other Documents===
-
-OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
-
+=Licensing=
+This work is licensed under Creative Commons Attribution 4.0 International License.  
+Copyright 2018 [Open Compute Project Foundation].
