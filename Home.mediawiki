@@ -1,4 +1,4 @@
-[[File:OCP-Open-compute-hardware-fault-management-icon-3x-v1-1a.png|right]]
+
 ==Welcome==
 
 :Welcome to the OCP '''RAS API''' workstream. This is a CLA workstream of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
