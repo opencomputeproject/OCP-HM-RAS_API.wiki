@@ -23,14 +23,20 @@ When creating a specification to solve the standardization problem some major pa
 * '''Logging''' mechanism must solve RAS unique problems (Error storms, error sampling, etc.) 
 * RAS feature '''abstraction''' should be generic enough to have open source drivers that can do a reasonable job at managing RAS;<br /> while leaving the opportunity for hardware vendor to differentiate and keep innovating. 
 
-===Methodology===
+===Contributions===
 
-The current baseline is [https://www.opencompute.org/wp-content/uploads/2026/10/OCP-RAS-API-specification-v0.96.pdf Revision 0.96].  We plan to meet with companies that agree with this objective in order to draft a complete specification that solves the problem statement. 
+Get the *latest specification release*: [https://www.opencompute.org/wp-content/uploads/2026/10/OCP-RAS-API-specification-v0.96.pdf Revision 0.96].
 
 ==Workstream Leadership==
 
 * [mailto:drewwalton@microsoft.com Drew Walton (Microsoft)]
 * [mailto:jose.marinho@arm.com Jose Marinho (ARM)]
+
+===Methodology===
+
+The workstream sets the big-picture vision.
+We plan to meet with companies that agree with this objective in order to draft a complete specification that solves the problem statement.
+Industry forums are expected to standadize the protocol mapping to the relevant interfaces, e.g. Redfish or PLDM.
 
 ==Get Involved==
 
