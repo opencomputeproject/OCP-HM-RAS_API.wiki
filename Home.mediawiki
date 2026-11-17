@@ -40,7 +40,7 @@ Industry forums are expected to standardize the protocol mapping to the relevant
 
 As industry forums map the RAS API concepts to their system management protocols, we will add links to the specification where possible.  
 
-Here is an (example Redfish mapping of the RAS API)[https://github.com/opencomputeproject/OCP-HM-RAS_API/blob/main/docs/OCP-RAS-API-Redfish-Specification-v1.0.pdf] that was started by Microsoft and reviewed by RAS API workstream participants.  It uses Oem.OpenCompute_FaultMgmt as an OEM identifier.  This mapping is expected to be superseded by a Redfish mapping from DMTF.
+Here is an [https://github.com/opencomputeproject/OCP-HM-RAS_API/blob/main/docs/OCP-RAS-API-Redfish-Specification-v1.0.pdf example Redfish mapping of the RAS API] that was started by Microsoft and reviewed by RAS API workstream participants.  It uses Oem.OpenCompute_FaultMgmt as an OEM identifier.  This mapping is expected to be superseded by a Redfish mapping from DMTF.
 
 ==Get Involved==
 
