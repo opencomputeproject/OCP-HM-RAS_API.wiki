@@ -36,7 +36,11 @@ Get the *latest specification release*: [https://www.opencompute.org/wp-content/
 
 The workstream sets the big-picture vision.
 We plan to meet with companies that agree with this objective in order to draft a complete specification that solves the problem statement.
-Industry forums are expected to standadize the protocol mapping to the relevant interfaces, e.g. Redfish or PLDM.
+Industry forums are expected to standardize the protocol mapping to the relevant interfaces, e.g. Redfish or PLDM.
+
+As industry forums map the RAS API concepts to their system management protocols, we will add links to the specification where possible.  
+
+Here is an (example Redfish mapping of the RAS API)[https://github.com/opencomputeproject/OCP-HM-RAS_API/blob/main/docs/OCP-RAS-API-Redfish-Specification-v1.0.pdf] that was started by Microsoft and reviewed by RAS API workstream participants.  It uses Oem.OpenCompute_FaultMgmt as an OEM identifier.  This mapping is expected to be superseded by a Redfish mapping from DMTF.
 
 ==Get Involved==
 
