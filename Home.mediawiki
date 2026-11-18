@@ -25,7 +25,7 @@ When creating a specification to solve the standardization problem some major pa
 
 ===Contributions===
 
-Get the *latest specification release*: [https://www.opencompute.org/wp-content/uploads/2026/10/OCP-RAS-API-specification-v0.96.pdf Revision 0.96].
+Get the '''latest specification release''': [https://www.opencompute.org/wp-content/uploads/2026/10/OCP-RAS-API-specification-v0.96.pdf Revision 0.96].
 
 ==Workstream Leadership==
 
